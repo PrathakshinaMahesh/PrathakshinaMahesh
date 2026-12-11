@@ -1,4 +1,4 @@
-# Hi, I'm Prathakshina T. 👋
+# Hi, I'm Prathakshina M 👋
 
 🎓 **Mechanical Engineering Student | Aspiring Design & Product Development Engineer**
 
